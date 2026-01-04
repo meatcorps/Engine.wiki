@@ -54,6 +54,7 @@ var gameName = GlobalObjectManager.ObjectManager.Get<ArcadeGame>()?.Name;
 
 #### Example 2: Scene-Specific Entities
 Imagine a game scene where you want to track multiple enemies:
+
 **Notice** This is a bare bone example. For RayLib scenes with a BaseScene it will be done for you. For more detail check the documentation about Scenes / GameObjects in RayLib
  
 ```csharp
