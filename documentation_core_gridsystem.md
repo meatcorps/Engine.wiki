@@ -8,7 +8,7 @@ This grid system is handy when you want to do anything smart with a grid. Becaus
 ## Examples
 
 ### Check for walkable locations. This is used in CyberMaze:
-`
+```
 var analyzer = new GridAnalyzerYX<char>(levelData);
 var allowedDirections = new List<PointInt>();
 var allDirections = new PointInt[]
@@ -19,11 +19,11 @@ foreach (var direction in allDirections)
     if (((!exist) || neighbor != '#') && walkable)
         allowedDirections.Add(direction);
 }                            
-`
+```
 
 ### Search for a specific char
-`
+```
 var analyzer = new GridAnalyzerYX<char>(levelData);
 foreach (var position in analyzer.NeighborEqualSearch('2', player2Position))
                     playerPositions.Add(position);
-`
+```
