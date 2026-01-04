@@ -22,11 +22,32 @@ This pattern is used when the module needs configuration before it is finalized.
     *   A `Setup()` or `Load()` method to perform the actual registration in the `ObjectManager`.
 *   **Example**:
 ```csharp
-InputModule<MyGameActions>.Create()
-        .AddInputMapper(new KeyboardMapper())
-        .AddInputMapper(new GamepadMapper())
-        .WithAutoAssign()
-        .Setup(); // This is where the ObjectManager.Add/Register calls happen
+InputModule<GameInput>.Create()
+            .AddInputMapper(new GenericMapper<GameInput>(GlobalObjectManager.ObjectManager.Register(new RaylibKeyboardBinder<GameInput>()))
+                .AddInputKeyboard(0, GameInput.Up, KeyboardKey.Up)
+                .AddInputKeyboard(0, GameInput.Down, KeyboardKey.Down)
+                .AddInputKeyboard(0, GameInput.Left, KeyboardKey.Left)
+                .AddInputKeyboard(0, GameInput.Right, KeyboardKey.Right)
+                .AddInputKeyboard(0, GameInput.Start, KeyboardKey.Enter)
+                .AddInputKeyboard(0, GameInput.Action, KeyboardKey.Enter)
+                .AddAxis(0, 1, GameInput.Left, GameInput.Right, GameInput.Up, GameInput.Down)
+                .AddInputKeyboard(1, GameInput.Up, KeyboardKey.W)
+                .AddInputKeyboard(1, GameInput.Down, KeyboardKey.S)
+                .AddInputKeyboard(1, GameInput.Left, KeyboardKey.A)
+                .AddInputKeyboard(1, GameInput.Right, KeyboardKey.D)
+                .AddInputKeyboard(1, GameInput.Start, KeyboardKey.F)
+                .AddInputKeyboard(1, GameInput.Action, KeyboardKey.F)
+                .AddAxis(1, 1, GameInput.Left, GameInput.Right, GameInput.Up, GameInput.Down))
+            .AddInputMapper(new ControllerInputMapper<GameInput>(new SDLControllerDeviceManager())
+                .Map(GameInput.Start, ControllerInputEnum.AorCross)
+                .Map(GameInput.Action, ControllerInputEnum.Start)
+                .Map(GameInput.Down, ControllerInputEnum.DPadDown)
+                .Map(GameInput.Left, ControllerInputEnum.DPadLeft)
+                .Map(GameInput.Up, ControllerInputEnum.DPadUp)
+                .Map(GameInput.Right, ControllerInputEnum.DPadRight)
+                .SetDPadIsAxis(true))
+            .WithAutoAssign()
+            .Setup(); // This is where the ObjectManager.Add/Register calls happen
 ```
 
 
