@@ -3,7 +3,7 @@
 This grid system is handy when you want to do anything smart with a grid. Because you can go and jump to neighbors, search for specific objects.
 
 ## Implementation
-[text](https://github.com/meatcorps/Engine/blob/main/Meatcorps.Engine.Core/GridSystem/GridAnalyzerYX.cs)
+[SourceCode](https://github.com/meatcorps/Engine/blob/main/Meatcorps.Engine.Core/GridSystem/GridAnalyzerYX.cs)
 
 ## Examples
 
