@@ -21,7 +21,7 @@ foreach (var direction in allDirections)
 }                            
 ```
 
-### Search for a specific char
+### Search for a specific char used in Snake
 ```
 var analyzer = new GridAnalyzerYX<char>(levelData);
 foreach (var position in analyzer.NeighborEqualSearch('2', player2Position))
