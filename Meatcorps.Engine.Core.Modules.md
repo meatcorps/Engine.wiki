@@ -20,6 +20,11 @@ This pattern is used when the module needs configuration before it is finalized.
     *   A `Create()` method to start.
     *   Configuration methods that return `this` (the module instance).
     *   A `Setup()` or `Load()` method to perform the actual registration in the `ObjectManager`.
+    *   Use WithAutoAssign() to automatically switch between devices. This is ideal for single player sessions. If you don't use this then you need to manually assign it to players based on profileid and playerid. 
+
+**NOTICE**
+Player ID start always from 1
+   
 *   **Example**:
 ```csharp
 InputModule<GameInput>.Create()
