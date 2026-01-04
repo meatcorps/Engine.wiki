@@ -15,7 +15,7 @@ This is the most basic usage. You take two points and a normal from a timer to f
 ``` csharp
 // Assuming timer is an instance of FixedTimer or TimerOn
 // that has been started with a specific duration.
-float normal = timer.Normal; 
+float normal = timer.NormalizedElapsed; 
 
 // Apply easing to make it smooth
 float smoothedNormal = Tween.ApplyEasing(normal, EaseType.EaseInOutCubic);
