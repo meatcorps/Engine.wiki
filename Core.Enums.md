@@ -1,9 +1,3 @@
-Certainly! Here is a documentation-style explanation of the enums found in the `Meatcorps.Engine.Core.Enums` namespace, including use cases and code examples.
-
----
-
-# Meatcorps Engine Enums Documentation
-
 ## 1. ConfigValueType
 The `ConfigValueType` enum is used to categorize and identify the data type of configuration settings. This is particularly useful for systems that handle dynamic configuration loading (e.g., from JSON, XML, or a database) where the application needs to know how to parse or cast a raw value.
 
