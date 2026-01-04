@@ -1,4 +1,5 @@
 # Meatcorps Engine Wiki
+<img width="500" height="180" alt="MeatcorpsEngine" src="https://github.com/user-attachments/assets/7fc7e543-764d-4f0a-85b8-114ae3c6fec4" />
 
 ## What is the Meatcorps engine?
 Meatcorps.Engine is a lightweight, code-first game engine. That will always choose a code approach first instead of an IDE. Currently it is optimized for 2D games. But the engine will grow based on the needs of the game developed with it. So, for example if a game need 3D support the engine will. be extended for this. 
